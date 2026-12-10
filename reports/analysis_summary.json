@@ -1,0 +1,278 @@
+{
+  "dataset_profile": {
+    "rows": 10,
+    "columns": 33,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "column_names": [
+      "school",
+      "sex",
+      "age",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Medu",
+      "Fedu",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "traveltime",
+      "studytime",
+      "failures",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health",
+      "absences",
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "data_types": {
+      "school": "str",
+      "sex": "str",
+      "age": "int64",
+      "address": "str",
+      "famsize": "str",
+      "Pstatus": "str",
+      "Medu": "int64",
+      "Fedu": "int64",
+      "Mjob": "str",
+      "Fjob": "str",
+      "reason": "str",
+      "guardian": "str",
+      "traveltime": "int64",
+      "studytime": "int64",
+      "failures": "int64",
+      "schoolsup": "str",
+      "famsup": "str",
+      "paid": "str",
+      "activities": "str",
+      "nursery": "str",
+      "higher": "str",
+      "internet": "str",
+      "romantic": "str",
+      "famrel": "int64",
+      "freetime": "int64",
+      "goout": "int64",
+      "Dalc": "int64",
+      "Walc": "int64",
+      "health": "int64",
+      "absences": "int64",
+      "G1": "int64",
+      "G2": "int64",
+      "G3": "int64"
+    }
+  },
+  "cleaning_report": {
+    "missing_values": {
+      "total_missing": 0,
+      "missing_by_column": {}
+    },
+    "duplicates": {
+      "duplicate_row_count": 0,
+      "duplicate_rows": []
+    },
+    "rows_before": 10,
+    "rows_after": 10
+  },
+  "grade_summary": {
+    "G1": {
+      "mean": 10.1,
+      "median": 9.5,
+      "minimum": 5,
+      "maximum": 16,
+      "standard_deviation": 4.68
+    },
+    "G2": {
+      "mean": 10.8,
+      "median": 11.0,
+      "minimum": 5,
+      "maximum": 18,
+      "standard_deviation": 4.69
+    },
+    "G3": {
+      "mean": 11.3,
+      "median": 10.5,
+      "minimum": 6,
+      "maximum": 19,
+      "standard_deviation": 4.57
+    }
+  },
+  "correlations": {
+    "G1": {
+      "G1": 1.0,
+      "G2": 0.949,
+      "G3": 0.939,
+      "studytime": 0.368,
+      "failures": -0.233,
+      "absences": -0.399,
+      "health": 0.235,
+      "freetime": 0.247,
+      "goout": -0.522
+    },
+    "G2": {
+      "G1": 0.949,
+      "G2": 1.0,
+      "G3": 0.983,
+      "studytime": 0.24,
+      "failures": -0.21,
+      "absences": -0.432,
+      "health": 0.283,
+      "freetime": 0.308,
+      "goout": -0.635
+    },
+    "G3": {
+      "G1": 0.939,
+      "G2": 0.983,
+      "G3": 1.0,
+      "studytime": 0.284,
+      "failures": -0.1,
+      "absences": -0.372,
+      "health": 0.228,
+      "freetime": 0.21,
+      "goout": -0.696
+    },
+    "studytime": {
+      "G1": 0.368,
+      "G2": 0.24,
+      "G3": 0.284,
+      "studytime": 1.0,
+      "failures": -0.111,
+      "absences": -0.202,
+      "health": 0.356,
+      "freetime": -0.304,
+      "goout": -0.196
+    },
+    "failures": {
+      "G1": -0.233,
+      "G2": -0.21,
+      "G3": -0.1,
+      "studytime": -0.111,
+      "failures": 1.0,
+      "absences": 0.533,
+      "health": -0.089,
+      "freetime": -0.0,
+      "goout": -0.196
+    },
+    "absences": {
+      "G1": -0.399,
+      "G2": -0.432,
+      "G3": -0.372,
+      "studytime": -0.202,
+      "failures": 0.533,
+      "absences": 1.0,
+      "health": 0.059,
+      "freetime": -0.101,
+      "goout": 0.076
+    },
+    "health": {
+      "G1": 0.235,
+      "G2": 0.283,
+      "G3": 0.228,
+      "studytime": 0.356,
+      "failures": -0.089,
+      "absences": 0.059,
+      "health": 1.0,
+      "freetime": 0.61,
+      "goout": -0.55
+    },
+    "freetime": {
+      "G1": 0.247,
+      "G2": 0.308,
+      "G3": 0.21,
+      "studytime": -0.304,
+      "failures": -0.0,
+      "absences": -0.101,
+      "health": 0.61,
+      "freetime": 1.0,
+      "goout": -0.358
+    },
+    "goout": {
+      "G1": -0.522,
+      "G2": -0.635,
+      "G3": -0.696,
+      "studytime": -0.196,
+      "failures": -0.196,
+      "absences": 0.076,
+      "health": -0.55,
+      "freetime": -0.358,
+      "goout": 1.0
+    }
+  },
+  "grouped_analysis": {
+    "gender": {
+      "F": {
+        "count": 6,
+        "mean": 8.83
+      },
+      "M": {
+        "count": 4,
+        "mean": 15.0
+      }
+    },
+    "family_support": {
+      "no": {
+        "count": 3,
+        "mean": 9.0
+      },
+      "yes": {
+        "count": 7,
+        "mean": 12.29
+      }
+    },
+    "internet": {
+      "no": {
+        "count": 3,
+        "mean": 7.33
+      },
+      "yes": {
+        "count": 7,
+        "mean": 13.0
+      }
+    },
+    "study_time": {
+      "2": {
+        "count": 9,
+        "mean": 10.89
+      },
+      "3": {
+        "count": 1,
+        "mean": 15.0
+      }
+    },
+    "failures": {
+      "0": {
+        "count": 9,
+        "mean": 11.44
+      },
+      "3": {
+        "count": 1,
+        "mean": 10.0
+      }
+    }
+  },
+  "insights": [
+    "The 10 selected students have an average final grade of 11.30.",
+    "Final grade ranges from 6 to 19.",
+    "The highest final grade is 19; the lowest is 6.",
+    "Average study time category is 2.10.",
+    "Average absence count is 4.20.",
+    "The G1-G3 correlation is 0.939.",
+    "The G2-G3 correlation is 0.983.",
+    "These observations describe only the selected 10 rows and are not generalizable."
+  ],
+  "processed_rows": 10,
+  "processed_columns": 37
+}

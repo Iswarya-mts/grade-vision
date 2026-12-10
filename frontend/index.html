@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduTrack - Student Academic Performance Analytics</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">EDUCATION ANALYTICS</p>
+      <h1>EduTrack</h1>
+    </div>
+    <span class="scope-badge">Selected records: 10</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">DASHBOARD OVERVIEW</p>
+        <h2>Student Academic Performance</h2>
+        <p class="subtitle">Analysis of the first 10 records from the student dataset.</p>
+      </div>
+    </section>
+
+    <section class="cards" aria-label="Key metrics">
+      <article class="card"><p>Total Students</p><strong id="totalStudents">--</strong></article>
+      <article class="card"><p>Average Final Grade</p><strong id="averageGrade">--</strong></article>
+      <article class="card"><p>Highest Final Grade</p><strong id="highestGrade">--</strong></article>
+      <article class="card"><p>Lowest Final Grade</p><strong id="lowestGrade">--</strong></article>
+    </section>
+
+    <section class="chart-grid">
+      <article class="panel"><h3>Academic Grades</h3><img id="gradesChart" alt="Academic grades line chart"></article>
+      <article class="panel"><h3>Grade Distribution</h3><img id="gradeDistributionChart" alt="Grade distribution chart"></article>
+      <article class="panel"><h3>Gender Distribution</h3><img id="genderChart" alt="Gender distribution chart"></article>
+      <article class="panel"><h3>Study Time</h3><img id="studyTimeChart" alt="Study time chart"></article>
+      <article class="panel"><h3>Absences</h3><img id="absencesChart" alt="Absences chart"></article>
+      <article class="panel"><h3>Family Support</h3><img id="familySupportChart" alt="Family support chart"></article>
+    </section>
+
+    <section class="panel insights-panel">
+      <h3>Academic Performance Insights</h3>
+      <ul id="insightsList"></ul>
+    </section>
+
+    <section class="panel table-panel">
+      <h3>Selected Student Records</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Sex</th><th>Age</th><th>Study Time</th><th>Failures</th><th>Family Support</th><th>Internet</th><th>Absences</th><th>G1</th><th>G2</th><th>G3</th></tr></thead>
+          <tbody id="studentRows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/dashboard.js"></script>
+</body>
+</html>
